@@ -5,7 +5,7 @@ import { useRouter } from 'next/router'
 import CourseSwitcher from './components/CourseSwitcher'
 
 export default {
-  logo: <img src="/images/botfusions-main-logo.png" alt="BotFusions Logo" style={{ height: '40px' }} />,
+  logo: <img src="/images/botfusions-main-logo.png" alt="BotFusions Logo" style={{ height: '48px' }} />,
   navbar: {
     extraContent: <CourseSwitcher />
   },

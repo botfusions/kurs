@@ -1,15 +1,27 @@
-# Antigravity for Product Managers - Website
+# BotFusions for Product Managers - Website
 
-Bu proje, "Antigravity for Product Managers" kursunun web sitesidir. Next.js ve Nextra kullanılarak oluşturulmuştur.
+Bu proje, orijinal "Antigravity for Product Managers" kursunun **BotFusions** markası altında yeniden yapılandırılmış ve tamamen Türkçe'ye uyarlanmış web sitesidir.
+
+## 🚀 Proje Durumu ve Son Güncellemeler
+
+### ✅ Tamamlanan Dönüşümler:
+*   **Marka:** "Antigravity" ismi **"BotFusions"** olarak güncellendi.
+*   **Logo & Görsel:** Yeni **BotFusions logosu** entegre edildi.
+*   **İçerik:** Tüm navigasyon, ana sayfa ve kurs materyalleri **Türkçe'ye** çevrildi.
+*   **Yapı:** 
+    *   **Ana Kurs:** BotFusions ana içeriği (Türkçe).
+    *   **Arşiv:** Eski Claude Code içeriği `/claude-course` altına taşındı.
+*   **Navigasyon:** Sağ üst köşeye iki bölüm arasında geçiş sağlayan dinamik bir buton eklendi.
+*   **Footer:**
+    *   Sol: *"by Carl Vellotti'den esinlenilmiştir"* referansı korundu.
+    *   Sağ: `info@botfusions.com` iletişim adresi eklendi.
+*   **Güvenlik:** Proje taranarak temizlendi ve versiyon kontrolüne (Git) alındı.
 
 ## 🌟 Özellikler
 
-- **Çift Modül Yapısı:** 
-  - **Antigravity Kursu:** Ana site içeriği (Türkçe).
-  - **Claude Code Arşivi:** Orijinal "Claude Code for Product Managers" kursunun arşivi (`/claude-course`).
-- **Navigasyon Geçişi:** İki bölüm arasında sağ üst köşedeki düğme ile kolay geçiş.
-- **Dinamik İçerik:** `course-materials` klasöründen otomatik menü oluşturma.
-- **Tamamen Türkçe:** Arayüz, navigasyon ve içerikler Türkçeleştirildi.
+- **Çift Modül Yapısı:** Hem modern BotFusions kursuna hem de klasik Claude Code arşivine tek yerden erişim.
+- **Dinamik İçerik:** `course-materials` üzerinden otomatik menü oluşturma.
+- **Nextra Altyapısı:** Hızlı, statik ve SEO dostu dokümantasyon yapısı.
 
 ## 🚀 Geliştirme
 

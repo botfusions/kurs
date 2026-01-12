@@ -1,0 +1,71 @@
+# Agile Execution & Delivery with AI
+
+Product Management isn't just about big ideas; it's about execution. The day-to-day grind of writing tickets, prioritizing the backlog, and communicating updates can be exhausting. AI acts as your "Execution Assistant," handling the boilerplate so you can focus on decision-making.
+
+## 1. Writing Effective User Stories
+
+A well-written user story clears ambiguity for engineers and QA. AI is excellent at enforcing structure (Gherkin syntax) and ensuring completeness.
+
+### The Problem
+PMs often write: *"As a user, I want to login."*
+Engineers ask: *"What about errors? Forgot password? SSO?"*
+
+### The AI Solution: PROMPT Template
+
+```markdown
+Act as a Technical Product Manager. I need to write a user story for [Feature Name].
+
+**Context**: [Brief description of what we are building]
+**User**: [Persona Name]
+
+Please generate a User Story including:
+1. **Title**: Concise and standard format.
+2. **User Story**: As a <user>, I want <action>, so that <benefit>.
+3. **Acceptance Criteria (Gherkin)**: Given/When/Then scenarios. Include happy path and at least 2 edge cases (error states).
+4. **Technical Notes**: Suggestions for the engineering team (e.g., security considerations).
+```
+
+## 2. Backlog Prioritization Assistance
+
+When you have 50 tickets and only 2 weeks, how do you choose? AI can help you apply prioritization frameworks (RICE, MoSCoW) objectively.
+
+### The "RICE Scorer" Prompt
+
+```markdown
+I have a list of backlog items. Help me prioritize them using the RICE framework (Reach, Impact, Confidence, Effort).
+
+**Goal**: [Current Sprint Goal, e.g., "Increase user retention"]
+
+**Items**:
+1. [Item A]
+2. [Item B]
+3. [Item C]
+
+Estimate logical scores for Reach, Impact, and Confidence (1-10). Assume Effort is unknown, but highlight which items seem "High Effort" vs "Low Effort".
+Recommend the top 3 items to tackle this sprint.
+```
+
+## 3. Automated Release Notes & Changelogs
+
+Turning a list of merged Pull Requests or Jira tickets into a readable update for stakeholders is tedious.
+
+### Workflow
+1.  **Export**: Get a list of completed ticket titles/descriptions.
+2.  **Process**: Feed them to the AI.
+
+### The "Changelog Drafter" Prompt
+
+```markdown
+Here is a list of features and bug fixes we completed this week:
+[Paste List]
+
+Please write a Release Note update for 2 audiences:
+1. **Internal (Sales/Support)**: Focus on what's new, how to sell it, and any known limitations. Key tone: Informative and enabling.
+2. **External (Users)**: Focus on value and benefits. Tone: Exciting and professional. Use emojis.
+```
+
+## Exercise
+
+1.  Pick one feature you are currently working on.
+2.  Use the **User Story Prompt** to generate a full ticket.
+3.  Review the "Edge Cases" it generated—did you miss any of those in your original plan?

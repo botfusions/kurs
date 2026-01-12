@@ -1,0 +1,180 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-12-05",
+  "levels": [
+    {
+      "id": "1",
+      "name": "Temeller",
+      "description": "Temel Claude Code mekanikleri",
+      "modules": [
+        {
+          "id": "1.1",
+          "title": "Hoşgeldiniz",
+          "slug": "welcome",
+          "path": "lesson-modules/1-fundamentals/1.1-welcome/CLAUDE.md",
+          "command": "start-1-1",
+          "description": "Claude Code'a Giriş",
+          "estimatedMinutes": 10
+        },
+        {
+          "id": "1.2",
+          "title": "Dosyaları Görselleştirme",
+          "slug": "visualizing-files",
+          "path": "lesson-modules/1-fundamentals/1.2-visualizing-files/CLAUDE.md",
+          "command": "start-1-2",
+          "description": "Görsel çalışma alanınızı kurun",
+          "estimatedMinutes": 15
+        },
+        {
+          "id": "1.3",
+          "title": "İlk Görevler",
+          "slug": "first-tasks",
+          "path": "lesson-modules/1-fundamentals/1.3-first-tasks/CLAUDE.md",
+          "command": "start-1-3",
+          "description": "Dosya okuma, içerik dönüştürme ve çıktı stillerini kullanma",
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "1.4",
+          "title": "Ajanlar",
+          "slug": "agents",
+          "path": "lesson-modules/1-fundamentals/1.4-agents/CLAUDE.md",
+          "command": "start-1-4",
+          "description": "Paralel çalışmak için Claude'u klonlayın",
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "1.5",
+          "title": "Özel Alt Ajanlar",
+          "slug": "custom-subagents",
+          "path": "lesson-modules/1-fundamentals/1.5-custom-subagents/CLAUDE.md",
+          "command": "start-1-5",
+          "description": "Özel personalarla özelleştirilmiş ajanlar oluşturun",
+          "estimatedMinutes": 15
+        },
+        {
+          "id": "1.6",
+          "title": "Proje Belleği",
+          "slug": "project-memory",
+          "path": "lesson-modules/1-fundamentals/1.6-project-memory/CLAUDE.md",
+          "command": "start-1-6",
+          "description": "Proje bağlamı için CLAUDE.md kullanımı",
+          "estimatedMinutes": 15
+        },
+        {
+          "id": "1.7",
+          "title": "Claude Code Navigasyonu",
+          "slug": "claude-code-navigation",
+          "path": "lesson-modules/1-fundamentals/1.7-claude-code-navigation/CLAUDE.md",
+          "command": "start-1-7",
+          "description": "Navigasyon becerileri ve klavye kısayolları",
+          "estimatedMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "PM İş Akışları",
+      "description": "Gerçek Ürün Yönetimi görevleri",
+      "modules": [
+        {
+          "id": "2.1",
+          "title": "PRD Yazma",
+          "slug": "write-prd",
+          "path": "lesson-modules/2-advanced-pm-work/2.1-write-prd/CLAUDE.md",
+          "command": "start-2-1",
+          "description": "Ürün Gereksinim Dokümanları Oluşturma",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "2.2",
+          "title": "Veri Analizi",
+          "slug": "analyze-data",
+          "path": "lesson-modules/2-advanced-pm-work/2.2-analyze-data/CLAUDE.md",
+          "command": "start-2-2",
+          "description": "Veri ve analizlerle çalışma",
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "2.3",
+          "title": "Ürün Stratejisi",
+          "slug": "product-strategy",
+          "path": "lesson-modules/2-advanced-pm-work/2.3-product-strategy/CLAUDE.md",
+          "command": "start-2-3",
+          "description": "Stratejik planlama ve önceliklendirme",
+          "estimatedMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Nano Banana",
+      "description": "Gemini 3 Pro ile AI Görsel Üretimi",
+      "modules": [
+        {
+          "id": "3.1.1",
+          "title": "Hoşgeldiniz & İlk Üretim",
+          "slug": "welcome-first-generation",
+          "path": "lesson-modules/3-nano-banana/3.1-intro-to-image-gen/3.1.1-welcome/CLAUDE.md",
+          "command": "start-3-1-1",
+          "description": "API anahtarınızı kurun ve ilk görselinizi üretin",
+          "estimatedMinutes": 10
+        },
+        {
+          "id": "3.1.2",
+          "title": "Temelleri Anlamak",
+          "slug": "understanding-basics",
+          "path": "lesson-modules/3-nano-banana/3.1-intro-to-image-gen/3.1.2-basics/CLAUDE.md",
+          "command": "start-3-1-2",
+          "description": "Parametreler, en-boy oranları, çözünürlük ve yineleme hakkında bilgi edinin",
+          "estimatedMinutes": 15
+        },
+        {
+          "id": "3.1.3",
+          "title": "Tutarlılık & Stil",
+          "slug": "consistency-style",
+          "path": "lesson-modules/3-nano-banana/3.1-intro-to-image-gen/3.1.3-style/CLAUDE.md",
+          "command": "start-3-1-3",
+          "description": "Prompt yazmanın Altın Kuralları, referans görseller ve varyantlarda uzmanlaşın",
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "3.1.4",
+          "title": "Stil Veritabanınızı Oluşturma",
+          "slug": "style-database",
+          "path": "lesson-modules/3-nano-banana/3.1-intro-to-image-gen/3.1.4-style-database/CLAUDE.md",
+          "command": "start-3-1-4",
+          "description": "Yeniden kullanılabilir stil kütüphanesi oluşturun ve herhangi bir görselden stil çıkarmayı öğrenin",
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "3.2.1",
+          "title": "Kullanıcılar & Ürün Görselleri",
+          "slug": "users-product-visuals",
+          "path": "lesson-modules/3-nano-banana/3.2-pm-use-cases/3.2.1-users-product/CLAUDE.md",
+          "command": "start-3-2-1",
+          "description": "Personalar, yolculuk haritaları, tel kafesler ve ürün sunumları için yaşam tarzı çekimleri oluşturun",
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "3.2.2",
+          "title": "Strateji & Mimari Görselleri",
+          "slug": "strategy-architecture-visuals",
+          "path": "lesson-modules/3-nano-banana/3.2-pm-use-cases/3.2.2-strategy-architecture/CLAUDE.md",
+          "command": "start-3-2-2",
+          "description": "Sistem mimarisi diyagramları, önceliklendirme matrisleri ve ürün yol haritaları oluşturun",
+          "estimatedMinutes": 20
+        },
+        {
+          "id": "3.2.3",
+          "title": "Pazarlama & Lansman Varlıkları",
+          "slug": "marketing-launch-assets",
+          "path": "lesson-modules/3-nano-banana/3.2-pm-use-cases/3.2.3-marketing/CLAUDE.md",
+          "command": "start-3-2-3",
+          "description": "Uygulama mağazası grafikleri, sosyal medya reklamları ve lansman duyuru görselleri oluşturun",
+          "estimatedMinutes": 20
+        }
+      ]
+    }
+  ]
+}

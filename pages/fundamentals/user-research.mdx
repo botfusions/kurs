@@ -1,0 +1,71 @@
+# User Research & Discovery with AI
+
+In this module, we will explore how AI can accelerate and deepen your user research process. While AI cannot replace the empathy and nuance of direct human interaction, it is an incredibly powerful tool for synthesis, pattern recognition, and simulation.
+
+## 1. Synthesizing User Interviews
+
+One of the most time-consuming parts of user research is transcribing and analyzing hours of interview footage. AI can turn this days-long process into minutes.
+
+### The Workflow
+
+1.  **Transcribe**: Use tools like Otter.ai, Rev, or OpenAI's Whisper to generate transcripts.
+2.  **Anonymize**: Ensure PII (Personally Identifiable Information) is removed.
+3.  **Analyze**: Feed the transcripts into an LLM to extract key themes.
+
+### Prompt Template: The "Insight Extractor"
+
+```markdown
+Act as a Senior User Researcher. I will provide you with transcripts from 5 user interviews regarding [Product/Feature Name].
+
+Please analyze these transcripts and provide:
+1. **Top 3 Pain Points**: The most burning problems users mentioned (with direct quotes).
+2. **Feature Requests**: What are they explicitly asking for?
+3. **Surprising Insights**: What did we not expect to hear?
+4. **Sentiment Analysis**: Overall mood of the users towards the current solution.
+
+[Paste Transcripts Here]
+```
+
+## 2. Generating User Personas
+
+Once you have your raw data, you can use AI to create or refine user personas. This helps in making the data more relatable and actionable for the engineering and design teams.
+
+### Prompt Template: The "Persona Generator"
+
+```markdown
+Based on the interview insights provided above, create 2 distinct user personas.
+
+For each persona in a JSON format:
+- **Name**: (Give them a catchy name, e.g., "Busy Bob")
+- **Role**: Job title and context
+- **Goals**: What are they trying to achieve?
+- **Frustrations**: What blocks them?
+- **Quote**: A representative sentence they might say.
+```
+
+## 3. Simulating User Feedback (Synthetic Users)
+
+> [!WARNING]
+> Synthetic users are **not** real users. They are useful for *hypothesis testing* and *sanity checks*, but they should never replace validation with actual humans.
+
+You can use LLMs to simulate how a specific persona might react to a new feature idea or value proposition.
+
+### Prompt Template: The "Synthetic Critic"
+
+```markdown
+Act as the "Busy Bob" persona we defined earlier.
+
+I am going to pitch you a new feature idea:
+"[Insert Feature Description]"
+
+React to this pitch from Bob's perspective.
+1. Strictly evaluate if this solves your "Frustrations".
+2. Would you pay for this?
+3. What is the first question you would ask?
+```
+
+## Exercise
+
+1.  Take a recent customer email or support ticket.
+2.  Use the "Insight Extractor" prompt (modified for a single input) to find the core pain point.
+3.  Draft a reply that addresses that specific pain point effectively.

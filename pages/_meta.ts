@@ -6,6 +6,15 @@ export default
     "advanced": "Modül 2: İleri Düzey",
     "company-context": "TaskFlow Bağlamı",
     "claude-course": "Claude Code Eğitimi",
+    "blog_link": {
+      "title": "Yapay Zeka ve CLI",
+      "type": "page",
+      "href": "/blog/tr",
+      "newWindow": true
+    },
+    "blog": {
+      "display": "hidden"
+    },
     "search": "Ara"
   }
 

@@ -1,0 +1,75 @@
+---
+title: "Claude Code Eksiksiz Kullanım Kılavuzu"
+date: 2026-01-14
+description: "Claude Code kullanımına dair kapsamlı rehber, ipuçları ve en iyi pratikler."
+tag: "Geliştirici Araçları"
+author: "Sankalp"
+image: "/images/blog/claude-code-hero.png"
+---
+
+import BlogPostLayout from "../../../components/BlogPostLayout";
+
+<BlogPostLayout>
+
+Birçok kullanıcı Claude Code'u (CC) yanlış araçlarda veya eksik özelliklerle kullanarak potansiyelinin %50'sini çöpe atıyor. İşte videodaki bilgilere dayanarak hazırlanan doğru kullanım rehberi.
+
+## ❓ Claude Code'u Neden Yanlış Kullanıyoruz?
+
+Videoya göre yapılan en büyük hatalar ve nedenleri şunlardır:
+
+1. **Cursor Israrı:** Çoğu kişi CC'yi Cursor içinde (CLI veya eklenti olarak) kullanıyor. Ancak Cursor zaten VS Code'un bir çatalıdır (fork). CC eklentisi Cursor içinde sık sık hata veriyor, yavaşlıyor ve bazen tamamen bozuluyor. Ayrıca CC varken Cursor'a ayda 20$ ödemek gereksiz bir maliyet.
+2. **Sadece Eklentiye Güvenmek:** VS Code eklentisi temiz bir arayüz sunsa da, CC'nin en büyük gücü olan **"Plan Mode" (Planlama Modu)** eklenti tarafında çok kısıtlıdır. Sizi sorgulamaz, seçenek sunmaz.
+3. **Masaüstü Uygulamasıyla Sınırlı Kalmak:** Masaüstü uygulaması ajan yönetimi için iyidir ancak **Plan Modu yoktur**. Bu, uygulamanın beynini kullanmamak demektir.
+
+---
+
+## 🏆 Altın Standart: En İyi Kullanım Yöntemi
+
+**Yöntem:** Visual Studio Code (VS Code) içerisinde terminalde (CLI) Claude Code kullanmak.
+
+### Neden Bu Yöntem?
+
+- **En Yeni Özellikler:** Anthropic, yeni özellikleri (Opus 4.5 gibi modeller ve güncellemeler) her zaman önce CLI'ya getirir.
+- **Gelişmiş Plan Modu:** CLI, size sorular sorar, çoktan seçmeli seçenekler sunar, fikirlerinizi netleştirir ve web araması yaparak en iyi mimariyi kurar.
+- **Stabilite:** Saf VS Code üzerinde çalıştığı için çakışma ve bozulma riski en düşüktür.
+
+---
+
+## 🛠️ Adım Adım Kurulum ve Kurulum
+
+1. **VS Code İndirin:** Tamamen ücretsiz ve saf bir kod editörüdür.
+2. **Terminali Açın:** `Ctrl + ~` (Mac'te `Cmd + ~`) ile terminali açın. Sağ tarafa sabitlemek (Panel Position: Right) daha iyi bir görüş alanı sağlar.
+3. **Claude Code'u Yükleyin:** Terminale aşağıdaki komutu girin (Genel kurulum komutu):
+
+   ```bash
+   npm install -g @anthropic-ai/claude-code
+   ```
+
+4. **Başlatın:** Terminale sadece `claude` yazıp enter'a basın.
+5. **Plan Modunu Aktif Edin:** Claude içindeyken `Shift + Tab` tuşuna iki kez basarak **Plan Mode**'u açın. Bu, sihrin gerçekleştiği yerdir.
+
+---
+
+## 🚀 Planlama Modu Nasıl Kullanılır? (Örnek: Not Uygulaması)
+
+1. **İstemi Girin:** "Bana Notion benzeri, AI destekli bir not uygulaması yap" deyin.
+2. **Mülakatı Başlatın:** Claude size şunları soracaktır:
+   - Hangi AI özelliklerini istersiniz? (Yazma asistanı, akıllı arama, ses kaydı vb.)
+   - Veriler nerede saklansın? (Local Browser veya Cloud)
+   - Tasarım nasıl olsun? (Dark Mode, Minimalist vb.)
+3. **Onay Verin:** Claude tüm mimariyi kuracak, web araması yapacak ve hatasız bir şekilde uygulamayı tek seferde (One-shot) inşa edecektir.
+
+---
+
+## 🔍 Eksik Görülen Noktalar ve Tamamlamalar
+
+Videoda değinilmeyen ancak profesyonel kullanım için kritik olan noktalar şunlardır:
+
+- **Maliyet Yönetimi:** Claude Code, Anthropic API üzerinden çalışır. Bu, kullandığınız token kadar ödeme yapacağınız anlamına gelir. Sabit 20$ yerine, yoğunluğunuza göre daha az veya daha çok ödeyebilirsiniz. Bütçe limitlerinizi Anthropic Console üzerinden ayarlamayı unutmayın.
+- **Güvenlik (Permissions):** CLI üzerinde CC'ye dosya okuma, yazma ve terminal komutu çalıştırma yetkisi verirken dikkatli olun. Güvenmediğiniz repolarda "Auto-accept" (otomatik onay) özelliğini dikkatli kullanın.
+- **Model Seçimi:** Videoda "Opus 4.5" vurgusu yapılıyor (Video çekildiği tarihteki en güncel/gelecek model beklentisi). Ancak güncel durumda **Claude 3.5 Sonnet**, kodlama hızı ve maliyet dengesi açısından CLI'da en çok tercih edilen modeldir.
+- **Context (Bağlam) Yönetimi:** Projeniz büyüdükçe Claude'un tüm dosyaları okuması maliyeti artırabilir. Sadece ilgili dosyaları `@filename` şeklinde belirterek bağlama dahil etmek bütçe dostudur.
+
+**Özetle:** En iyi sonuç için Cursor'ı bir kenara bırakın, saf VS Code terminaline geçin ve Claude ile "Plan Mode" üzerinden konuşarak uygulama geliştirin.
+
+</BlogPostLayout>

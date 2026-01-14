@@ -1,0 +1,64 @@
+---
+title: "Kapsamlı Claude Code Rehberi"
+date: 2026-01-15
+description: "Eyad Khrais'ten Claude Code'u etkili kullanmak için eksiksiz bir rehber: Planlama, Bağlam Yönetimi ve Otomasyon."
+tag: "Yapay Zeka"
+author: "Eyad Khrais"
+image: "/images/blog/claude-guide-hero.png"
+---
+
+import BlogPostLayout from '../../../components/BlogPostLayout'
+
+<BlogPostLayout>
+
+# Kapsamlı Claude Code Rehberi
+
+> Bu yazı, Eyad Khrais'in [Twitter (X) paylaşımından](https://x.com/eyad_khrais/status/2010076957938188661) derlenmiştir.
+
+![Claude Code 101](https://pbs.twimg.com/media/G-U5_YwWMAA7Ulv?format=jpg&name=900x900)
+
+Claude Code ile proje geliştirirken verimliliğinizi artıracak en önemli ipuçlarını derledik. İşte dikkat etmeniz gerekenler:
+
+## 1. Önce Düşün (Think First)
+
+Bu en kritik adımdır. Uygulamaya geçmeden önce 2 kez `Shift + Tab` tuşlarına basarak **"Plan Modu"**na geçin. Ne yapacağınızı önceden planlamak sonuçları dramatik ölçüde iyileştirir.
+
+## 2. CLAUDE.md Dosyası
+
+Bu dosyayı Claude'u projenize alıştırmak için yaşayan bir belge olarak düşünün.
+*   Kısa tutun (maksimum 150-200 talimat).
+*   Spesifik olun.
+*   Kuralların "neden" var olduğunu açıklayın.
+
+## 3. Bağlam Yönetimi (Context Management)
+
+Bağlam kullanımınız %20-40 seviyelerine çıktığında kalite düşmeye başlar.
+*   Konuşmaları kapsamlı tutun.
+*   Harici bellek kullanın (`SCRATCHPAD.md` gibi).
+*   **İpucu:** Bağlam şiştiğinde `/clear` komutunu kullanın ve önemli kısımları tekrar yapıştırın.
+
+## 4. Promptlama (İstem Gönderme)
+
+*   Ne istediğinizi net belirtin.
+*   Ne **yapmaması** gerektiğini söyleyin (örn: "Aşırı mühendislik yapma").
+*   Kısıtlamalar için bağlam sağlayın.
+
+## 5. Model Seçimi
+
+*   **Opus 4.5:** Üst düzey akıl yürütme ve planlama için kullanın.
+*   **Sonnet:** Daha hızlı ve ucuz uygulama (implementasyon) için tercih edin.
+
+## 6. Araçlar (Tooling)
+
+*   **MCP (Model Context Protocol):** Modelin bağlamını genişletmek için kullanın.
+*   **Hooks:** Prettier veya type-checking gibi otomatik görevler için kancalar tanımlayın.
+*   **Slash Komutları:** Özel kısayollar oluşturun.
+
+## 7. Otomasyon
+
+Otomatik iş akışlarına (PR incelemeleri veya loglama gibi) entegre etmek için Claude Code'u `-p` bayrağı ile "headless" (arayüzsüz) modda çalıştırabilirsiniz.
+
+---
+*Orijinal Kaynak: [Eyad Khrais - X](https://x.com/eyad_khrais/status/2010076957938188661)*
+
+</BlogPostLayout>

@@ -1,0 +1,101 @@
+---
+title: "Claude Code 2.0 Rehberi ve Kodlama Ajanlarını Daha İyi Kullanmak"
+date: 2026-01-14
+description: "Sankalp'in Claude Code 2.0 deneyimleri, Opus 4.5'in yükselişi ve kodlama ajanlarını daha etkili kullanmak için kapsamlı bir rehber."
+tag: "Geliştirici Araçları"
+author: "Sankalp"
+image: "/images/blog/claude-code-2-hero.png"
+---
+
+import BlogPostLayout from '../../../components/BlogPostLayout'
+
+<BlogPostLayout>
+
+
+
+> **Not:** Bu yazı, Sankalp'in 28 Aralık 2025 tarihli [orijinal makalesinin](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents/) genişletilmiş Türkçe çevirisidir.
+
+2024 Temmuz'unda, Claude 3.5 Sonnet'in "Code" yetenekleri hakkında yazdığım yazıdan bu yana çok şey değişti. Bu yazıda, LLM (Büyük Dil Modeli) dünyasındaki son gelişmeleri, Claude Code ekosistemindeki yenilikleri (`CLAUDE.md`, scratchpad, alt-ajanlar gibi) ve bağlam mühendisliği (Context Engineering) kavramını derinlemesine inceleyeceğiz.
+
+## Neden Bu Yazıyı Yazdım?
+
+Kodlama ajanları artık sadece kod yazan araçlar değil. Claude Code 2.0, veri analizi yapabilen, planlama yeteneği olan ve sizin adınıza "dijital ayak işlerini" halledebilen genel amaçlı bir ajana dönüşüyor. Bu araçların potansiyeli çok yüksek ancak çoğu kullanıcı hala yüzeysel özelliklerle sınırlı kalıyor. Amacım, bu araçların arkasındaki düşünce sürecini (The Map) göstererek, kendi yolunuzu (The Territory) çizmenize yardımcı olmak.
+
+## Güncel Kalmanın Formülü
+
+Yapay zeka alanı o kadar hızlı ilerliyor ki, Andrej Karpathy'nin dediği gibi, "yerinde saymak aslında geri gitmektir". Bu tempoda kaybolmamak için üç temel bileşene ihtiyacınız var:
+
+1.  **Araç Hakimiyeti:** Yeni çıkan araçları (Code 2.0, yeni modeller vb.) sadece okumakla kalmayın, bizzat indirip kullanın.
+2.  **Alan Bilgisi (Domain Knowledge):** Kendi uzmanlık alanınızda derinleşmeye devam edin. AI çıktılarını yargılayabilmek ve doğru yönlendirebilmek için sağlam bir temel bilgiye ihtiyacınız var.
+3.  **Açık Bir Zihin:** Marka fanatikliği yapmayın. Dün OpenAI iyiydi, bugün Anthropic, yarın Google. En iyi (State of the Art) model hangisiyse onu denemekten çekinmeyin.
+
+## Opus 4.5: Yeni Standart
+
+2025 sonlarında çıkan **Claude Opus 4.5**, kodlama ve işbirliği konusunda çıtayı yükseltti. Neden bu kadar sevildi?
+
+*   **Hız ve Akıcılık:** Önceki versiyonlara göre çok daha hızlı yanıt veriyor.
+*   **Niyet Algılama:** Sizi "anlıyor". Sadece yazdığınız kodu değil, ne yapmaya çalıştığınızı da kavrıyor.
+*   **Bir "Ruh" Taşıması:** GPT serisinin aksine, Claude ile çalışmak daha çok zeki bir iş arkadaşıyla sohbet etmek gibi hissettiriyor. "Tasteful engineering" (zevkli mühendislik) dediğimiz şey tam olarak bu.
+
+## Teknik Olmayanlar İçin Temel Kavramlar
+
+Eğer bu terimlere yabancıysanız, kısa bir özet geçelim:
+
+*   **Context (Bağlam):** Modelin çalışma belleğidir. Opus 4.5 ile bu alan 200.000 token'a kadar çıktı. Yani model, tüm projenizi "aklında tutabilir".
+*   **Tool Calling (Araç Kullanımı):** LLM'lerin dış dünyayla etkileşime girmesi. Örneğin, internette arama yapmak veya bir dosyayı kaydetmek.
+*   **Agents (Ajanlar):** Bir hedefi gerçekleştirmek için kendi kendine plan yapan ve araçları kullanan otonom sistemler.
+
+## Claude Code 2.0 İle Gelen Yenilikler
+
+Geliştirici deneyimini (DX) iyileştiren bir dizi "Yaşam Kalitesi" (QoL) güncellemesi geldi:
+
+### 1. Sözdizimi Vurgulama (Syntax Highlighting)
+Artık terminaldeki kod blokları ve diff (fark) çıktıları renklendirilmiş durumda. Okunabilirlik ciddi oranda arttı.
+
+### 2. Ultrathink Modu
+Karmaşık problemler için derinlemesine düşünme modu. Model, yanıt vermeden önce adım adım mantık yürütüyor (Chain of Thought), olası hataları öngörüyor ve daha sağlam bir çözüm sunuyor.
+
+### 3. Checkpointing (Kontrol Noktası)
+Belki de en hayat kurtarıcı özellik. `/rewind` komutu veya `Esc + Esc` kısayolu ile, modelin hatalı bir işlem yapmadan önceki haline anında geri dönebilirsiniz. Git reset ile uğraşmanıza gerek kalmaz.
+
+## Özellik Derinlemesine Bakış
+
+### Komutlar ve Alt-Ajanlar (Sub-agents)
+Slash (`/`) komutları ile iş akışınızı hızlandırabilirsiniz. Ancak asıl devrim **Alt-ajanlar**'da.
+
+*   **Explore (Keşif) Ajanı:** Projeye zarar vermeden sadece dosyaları okuyup analiz eden, "readonly" bir asistan.
+*   **Plan (Mimar) Ajanı:** Kod yazmadan önce çözümün mimarisini tasarlayan, `implementation_plan.md` gibi dosyalar oluşturan stratejist.
+
+### Bağlam Mühendisliği (Context Engineering)
+
+Ajanlar "token canavarıdır". Proje büyüdükçe, modele gönderilen veri miktarı artar ve bu da "Context Rot" (Bağlam Çürümesi) dediğimiz soruna yol açar; model odağını kaybeder, aptallaşır.
+
+Bunu önlemek için:
+*   **System Reminders:** Tıpkı bir `todo.md` dosyası gibi, modele her adımda hedeflerini hatırlatan sistem mesajları kullanın.
+*   **`CLAUDE.md`:** Proje kök dizininde, kodlama standartlarınızı ve proje kurallarınızı içeren bir dosya bulundurun. Claude her başlangıçta bunu okur.
+
+### MCP ve Beceriler (Skills)
+
+Model Context Protocol (MCP), Claude'un yeteneklerini genişletmenin standart yoludur. Tıpkı Matrix filminde Neo'ya "Kung Fu" yüklenmesi gibi, siz de Claude'a anında yeni yetenekler yükleyebilirsiniz.
+
+Örneğin:
+*   **Veritabanı Erişimi:** Supabase veya PostgreSQL veritabanınıza doğrudan sorgu atabilmesi.
+*   **Dökümantasyon:** Notion veya web üzerindeki dökümanları okuyabilmesi.
+
+## Benim İş Akışım
+
+Şu anda hibrit bir yaklaşım kullanıyorum:
+
+1.  **Claude Code (Ana Sürücü):** Taslak oluşturma, boilerplate kod yazma ve büyük refactoring işlemleri için.
+2.  **OpenAI Codex / GPT-5 (Denetçi):** Claude'un yazdığı kodu gözden geçirmek veya tıkandığı yerde alternatif çözüm üretmek için.
+3.  **Cursor (Manuel Müdahale):** Son rötuşlar ve ince ayarlar için.
+
+Karmaşık özellikler için "önce atılabilir taslak" (throw-away draft) yaklaşımını benimsiyorum. Hızlıca çalışan ama çirkin bir prototip yaptırıyorum, gereksinimleri anlıyorum, sonra temiz bir şekilde yeniden yazdırıyorum.
+
+## Sonuç
+
+2026 yılı, yapay zeka destekli yazılım geliştirme için heyecan verici olacak. Araçlar olgunlaşıyor, modeller akıllanıyor ve geliştiriciler olarak bizler artık "kod yazan" değil, "kod üreten sistemleri yöneten" mimarlara dönüşüyoruz.
+
+Bu yolculukta meraklı kalın, deney yapın ve en önemlisi: **Eğlenmeyi unutmayın.**
+
+</BlogPostLayout>

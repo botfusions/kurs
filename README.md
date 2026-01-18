@@ -13,12 +13,15 @@ Bu proje, orijinal "Antigravity for Product Managers" kursunun **BotFusions** ma
     *   **Arşiv:** Eski Claude Code içeriği `/claude-course` altına taşındı.
 *   **Navigasyon:** Sağ üst köşeye iki bölüm arasında geçiş sağlayan dinamik bir buton eklendi.
 *   **Footer:**
-    *   Sol: *"by Carl Vellotti'den esinlenilmiştir"* referansı korundu.
-    *   Sağ: `info@botfusions.com` iletişim adresi eklendi.
+    *   Sol: *"by Carl Vellotti'den esinlenilmiştir"* referansı kaldırıldı.
+    *   Sağ: `info@botfusions.com` iletişim adresi korundu.
 *   **Güvenlik:** Proje taranarak temizlendi ve versiyon kontrolüne (Git) alındı.
 *   **Blog:** Modern, 3 kolonlu ve "glassmorphism" tasarımlı yeni bir blog sayfası (`/blog`) eklendi.
     *   **Teknoloji:** Tailwind CSS ile özel grid yapısı ve görsel efektler.
     *   **Özellikler:** Kategori filtreleme, Newsletter alanı ve dinamik kart efektleri.
+*   **Çoklu Dil Desteği (TR/EN):**
+    *   Header'a hızlı geçiş için **TR / EN** dil değiştirici butonu eklendi.
+    *   Blog yazıları altında orijinal kaynak linkleri eklendi.
 
 ## 🌟 Özellikler
 

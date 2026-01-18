@@ -3,19 +3,23 @@ import { useConfig } from 'nextra-theme-docs'
 import { useRouter } from 'next/router'
 
 import CourseSwitcher from './components/CourseSwitcher'
+import LanguageSwitcher from './components/LanguageSwitcher'
 
 export default {
   logo: <img src="/images/botfusions-main-logo.png" alt="BotFusions Logo" style={{ height: '48px' }} />,
   navbar: {
-    extraContent: <CourseSwitcher />
+    extraContent: (
+      <>
+        <LanguageSwitcher />
+        <CourseSwitcher />
+      </>
+    )
   },
 
   footer: {
     content: (
       <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', alignItems: 'center' }}>
-        <span>
-          by Carl Vellotti'den esinlenilmiştir
-        </span>
+
         <a href="mailto:info@botfusions.com" style={{ textDecoration: 'none', fontWeight: 500 }}>
           info@botfusions.com
         </a>

@@ -5,3 +5,9 @@ out
 *.log
 
 .vercel
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
